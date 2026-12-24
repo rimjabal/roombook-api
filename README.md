@@ -1,8 +1,13 @@
 # RoomBook API
 
-Réservation des salles de l'école. Java 17, JUnit 5, Maven.
+Projet fictif du TP « Automatisation du pipeline CI/CD » (module DevOps).
+Gestion des réservations de salles : une salle ne peut pas être réservée deux fois
+sur le même créneau, ni au-delà de sa capacité.
 
-```
-./mvnw clean verify
-java -jar target/roombook-api-1.0.0-SNAPSHOT.jar
-```
+## Construire et tester
+
+    mvn clean verify
+
+## Lancer
+
+    java -jar target/roombook-api-1.0.0-SNAPSHOT.jar

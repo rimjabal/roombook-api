@@ -3,8 +3,8 @@ package ma.insea.roombook;
 import java.time.LocalDateTime;
 
 /** La réservation d'une salle sur un créneau [debut, fin[. */
-public record Reservation(Salle salle, String demandeur, LocalDateTime debut,
-                          LocalDateTime fin, int participants) {
+public record Reservation(Salle salle, String demandeur, LocalDateTime debut, LocalDateTime fin, int participants) {
+
     public Reservation {
         if (!fin.isAfter(debut)) {
             throw new IllegalArgumentException("La fin doit être postérieure au début");
